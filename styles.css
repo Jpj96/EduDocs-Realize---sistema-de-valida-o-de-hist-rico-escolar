@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;}
+
+
+ p{
+    text-align: justify;
+    margin: 60px;
+    text-align: justify;
+}
+
+
+#titulo{
+    background-color: #90c1de;
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    padding: 60px;
+}
+
+#status1{
+    background-color: rgb(163, 193, 220);
+    font-size: 60px;
+    text-align: center;
+    height: 100;
+}
+
+#discenteinformações{
+    background-color: rgb(163, 193, 220);
+    font-size: 1.5rem;
+    line-height: 1.5;
+}
+#verificação{
+    color: #040522;
+    font-size:20px;
+    font-weight: normal;
+    text-align: justify;
+}
+#status{
+    color: #20a825;
+    font-size:20px;
+    font-weight:normal;
+    text-align: justify;
+}
+#detalhes{
+    color: #040522;
+    font-size:20px;
+    font-weight: normal;
+    text-align:justify;
+}
+
+#íconeverificação img{
+    width: 64px;
+    height: 30;
+
+
+}
+    
+#rodapé{
+    background-color: #90c1de;
+    font-size: 20px;
+    color: #181616;
+    padding: 10px;
+}
